@@ -40,13 +40,13 @@ Each combination is listed as `server` - `client` with the first command to run 
 ```
 
 ```
-./interop -send -datagrams
+./interop -send -mode 0
 ```
 
 ### 2. Server -> Client: Datagrams
 
 ```
-./interop -server -send -datagrams
+./interop -server -send -mode 0
 ```
 
 ```
