@@ -21,12 +21,13 @@ Not open source (yet?), but some background can be found in [this blog post](htt
 
 # Matrix
 
-| Client\Server  | mengelbart/roq    | bbc/gst-roq  | Meetecho    |
+| Server\Client  | mengelbart/roq    | bbc/gst-roq  | Meetecho    |
 | -------------- | ----------------- | ------------ | ----------- |
-| mengelbart/roq | 1,2,3,4,5,6       |              | 2,4,6 *     |
-| bbc/gst-roq    |                   | 1,2,3,4,5,6? |             |
-| Lorenzo        | 1,3,5 *           |              | 1,2,3,4,5,6 |
+| mengelbart/roq | 1,2,3,4           | 1,2,3*,4*,5  | 1,3         |
+| bbc/gst-roq    | 1,2*,4*,6         | 1,2,3,4,5,6  |             |
+| Meetecho       | 2,4,              |              | 1,2,3,4,5,6 |
 
+*: Works but has issues, see TODOs in the list below.
 
 # How to run each Combination
 
@@ -53,7 +54,7 @@ Each combination is listed as `server` - `client` with the first command to run 
 ```
 
 ```
-./interop -ffmpeg -datagrams
+./interop -ffmpeg
 ```
 
 ### 3. Client -> Server: 1 Packet per Stream
@@ -201,6 +202,8 @@ TODO
 ./bbc-gst-roq-interop.sh --server --send --datagram
 ```
 
+TODO: Gstreamer crash at the end of the stream?
+
 ```
 ./interop -ffmpeg
 ```
@@ -222,6 +225,8 @@ TODO: Fix crash
 ```
 ./bbc-gst-roq-interop.sh --server --send --stream-per-frame
 ```
+
+TODO: Gstreamer crash after a couple of seconds into the stream?
 
 ```
 ./interop -ffmpeg
