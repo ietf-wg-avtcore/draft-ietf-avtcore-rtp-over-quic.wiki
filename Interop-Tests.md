@@ -1,12 +1,8 @@
 # Implementations
 
-## [mengelbart/roq](https://github.com/mengelbart/roq)
-
-## [bbc/gst-roq](https://github.com/bbc/gst-roq)
-
-## Meetecho
-
-Not open source (yet?), but some background can be found in [this blog post](https://www.meetecho.com/blog/roq-n-roll/).
+* [mengelbart/roq](https://github.com/mengelbart/roq)
+* [bbc/gst-roq](https://github.com/bbc/gst-roq)
+* Meetecho (Not open source (yet?), but some background can be found in [this blog post](https://www.meetecho.com/blog/roq-n-roll/).)
 
 # Testcases
 
