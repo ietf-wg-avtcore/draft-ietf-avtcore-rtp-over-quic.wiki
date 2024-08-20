@@ -77,7 +77,7 @@ Each combination is listed as `server` - `client` with the first command to run 
 ```
 
 ```
-
+./bbc-gst-roq-interop.sh --client --send --datagram
 ```
 
 ### 2. Server -> Client: Datagrams
@@ -87,20 +87,61 @@ Each combination is listed as `server` - `client` with the first command to run 
 ```
 
 ```
-
+./bbc-gst-roq-interop.sh --client --receive --datagram
 ```
 
 ### 3. Client -> Server: 1 Packet per Stream
 
+```
+./interop -server -ffmpeg
+```
+
+TODO: Fix errors logged from mengelbart/roq
+
+```
+./bbc-gst-roq-interop.sh --client --send --stream-per-frame
+```
+
 ### 4. Server -> Client: 1 Packet per Stream
+
+```
+./interop -server -ffmpeg -send
+```
+
+TODO: Fix lots of video corruption
+
+```
+./bbc-gst-roq-interop.sh --client --receive
+```
 
 ### 5. Client -> Server: Multiple Packets per Stream
 
+```
+./interop -server -ffmpeg
+```
+
+```
+./bbc-gst-roq-interop.sh --client --send --stream
+```
+
 ### 6. Server -> Client: Multiple Packets per Stream
+
+```
+TODO
+```
+
+```
+./bbc-gst-roq-interop.sh --client --receive
+```
+
 
 ### 7. Multiple flows
 
+TODO
+
 ### 8. Multiplexed RTP/RTCP using different flow IDs
+
+TODO
 
 ## mengelbart/roq - Meetecho
 
