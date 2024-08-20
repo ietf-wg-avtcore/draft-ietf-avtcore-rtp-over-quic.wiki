@@ -1,0 +1,55 @@
+# Implementations
+
+## [mengelbart/roq](https://github.com/mengelbart/roq)
+
+## [bbc/gst-roq](https://github.com/bbc/gst-roq)
+
+## Meetecho
+
+Not open source (yet?), but some background can be found in [this blog post](https://www.meetecho.com/blog/roq-n-roll/).
+
+# Testcases
+
+1. Client -> Server: Datagrams
+2. Server -> Client: Datagrams
+3. Client -> Server: 1 Packet per Stream
+4. Server -> Client: 1 Packet per Stream
+5. Client -> Server: Multiple Packets per Stream
+6. Server -> Client: Multiple Packets per Stream
+7. Multiple flows
+8. Multiplexed RTP/RTCP using different flow IDs
+
+# Matrix
+
+| Client\Server  | mengelbart/roq    | bbc/gst-roq  | Meetecho    |
+| -------------- | ----------------- | ------------ | ----------- |
+| mengelbart/roq | 1,2,3,4,5,6       |              | 2,4,6 *     |
+| bbc/gst-roq    |                   | 1,2,3,4,5,6? |             |
+| Lorenzo        | 1,3,5 *           |              | 1,2,3,4,5,6 |
+
+
+# How to run each Combination
+
+The following subsections list the basic commands for running the test cases listed above. For details on the respective implementation, please see the documentation of the implementation. Every implementation is responsible for its own documentation on how to build and run the interop test cases.
+
+Each combination is listed as `client` - `server`:
+
+## mengelbart/roq - mengelbart/roq
+
+## mengelbart/roq - bbc/gst-roq
+
+## mengelbart/roq - Meetecho
+
+## bbc/gst-roq - mengelbart/roq
+
+## bbc/gst-roq - bbc/gst-roq
+
+## bbc/gst-roq - Meetecho
+
+## Meetecho - mengelbart/roq
+
+## Meetecho - bbc/gst-roq
+
+## Meetecho - Meetecho
+
+
