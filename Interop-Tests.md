@@ -106,7 +106,7 @@ TODO
 ### 1. Client -> Server: Datagrams
 
 ```
-./interop -server -ffmpeg
+./interop -server
 ```
 
 ```
@@ -116,7 +116,7 @@ TODO
 ### 2. Server -> Client: Datagrams
 
 ```
-./interop -server -ffmpeg -send -datagrams
+./interop -server -send -mode 0
 ```
 
 ```
@@ -126,7 +126,7 @@ TODO
 ### 3. Client -> Server: 1 Packet per Stream
 
 ```
-./interop -server -ffmpeg
+./interop -server
 ```
 
 TODO: Fix errors logged from mengelbart/roq
@@ -138,7 +138,7 @@ TODO: Fix errors logged from mengelbart/roq
 ### 4. Server -> Client: 1 Packet per Stream
 
 ```
-./interop -server -ffmpeg -send
+./interop -server -send -mode 1
 ```
 
 TODO: Fix lots of video corruption
@@ -150,7 +150,7 @@ TODO: Fix lots of video corruption
 ### 5. Client -> Server: Multiple Packets per Stream
 
 ```
-./interop -server -ffmpeg
+./interop -server
 ```
 
 ```
@@ -160,12 +160,14 @@ TODO: Fix lots of video corruption
 ### 6. Server -> Client: Multiple Packets per Stream
 
 ```
-TODO
+./interop -server -send -mode 2
 ```
 
 ```
 ./bbc-gst-roq-interop.sh --client --receive
 ```
+
+TODO: Fix crash
 
 
 ### 7. Multiple flows
@@ -189,7 +191,7 @@ TODO
 ```
 
 ```
-./interop -ffmpeg -datagrams -send
+./interop -send -mode 0
 ```
 
 ### 2. Server -> Client: Datagrams
@@ -201,7 +203,7 @@ TODO
 TODO: Gstreamer crash at the end of the stream?
 
 ```
-./interop -ffmpeg
+./interop
 ```
 
 ### 3. Client -> Server: 1 Packet per Stream
@@ -213,7 +215,7 @@ TODO: Gstreamer crash at the end of the stream?
 TODO: Fix crash
 
 ```
-./interop -ffmpeg -send
+./interop -send -mode 1
 ```
 
 ### 4. Server -> Client: 1 Packet per Stream
@@ -225,7 +227,7 @@ TODO: Fix crash
 TODO: Gstreamer crash after a couple of seconds into the stream?
 
 ```
-./interop -ffmpeg
+./interop
 ```
 
 ### 5. Client -> Server: Multiple Packets per Stream
@@ -235,8 +237,10 @@ TODO: Gstreamer crash after a couple of seconds into the stream?
 ```
 
 ```
-TODO
+./interop -send -mode 2
 ```
+
+TODO: Fix crash
 
 ### 6. Server -> Client: Multiple Packets per Stream
 
@@ -245,7 +249,7 @@ TODO
 ```
 
 ```
-./interop -ffmpeg
+./interop
 ```
 
 ### 7. Multiple flows
