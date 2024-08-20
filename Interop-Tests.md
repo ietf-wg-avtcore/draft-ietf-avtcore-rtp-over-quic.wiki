@@ -152,30 +152,64 @@ TODO
 ### 1. Client -> Server: Datagrams
 
 ```
-
+./bbc-gst-roq-interop.sh --server --receive --datagram
 ```
 
 ```
-
+./interop -ffmpeg -datagrams -send
 ```
 
 ### 2. Server -> Client: Datagrams
 
 ```
-
+./bbc-gst-roq-interop.sh --server --send --datagram
 ```
 
 ```
-
+./interop -ffmpeg
 ```
 
 ### 3. Client -> Server: 1 Packet per Stream
 
+```
+./bbc-gst-roq-interop.sh --server --receive
+```
+
+TODO: Fix crash
+
+```
+./interop -ffmpeg -send
+```
+
 ### 4. Server -> Client: 1 Packet per Stream
+
+```
+./bbc-gst-roq-interop.sh --server --send --stream-per-frame
+```
+
+```
+./interop -ffmpeg
+```
 
 ### 5. Client -> Server: Multiple Packets per Stream
 
+```
+./bbc-gst-roq-interop.sh --server --receive
+```
+
+```
+TODO
+```
+
 ### 6. Server -> Client: Multiple Packets per Stream
+
+```
+./bbc-gst-roq-interop.sh --server --send --stream
+```
+
+```
+./interop -ffmpeg
+```
 
 ### 7. Multiple flows
 
