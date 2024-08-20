@@ -58,15 +58,51 @@ Each combination is listed as `server` - `client` with the first command to run 
 
 ### 3. Client -> Server: 1 Packet per Stream
 
+```
+./interop -server -ffmpeg
+```
+
+```
+./interop -ffmpeg -send
+```
+
 ### 4. Server -> Client: 1 Packet per Stream
+
+```
+./interop -server -ffmpeg -send 
+```
+
+```
+./interop -ffmpeg
+```
 
 ### 5. Client -> Server: Multiple Packets per Stream
 
+```
+./interop -server -ffmpeg
+```
+
+```
+TODO
+```
+
 ### 6. Server -> Client: Multiple Packets per Stream
+
+```
+TODO
+```
+
+```
+./interop -ffmpeg
+```
 
 ### 7. Multiple flows
 
+TODO
+
 ### 8. Multiplexed RTP/RTCP using different flow IDs
+
+TODO
 
 ## mengelbart/roq - bbc/gst-roq
 
