@@ -32,7 +32,7 @@ Not open source (yet?), but some background can be found in [this blog post](htt
 
 The following subsections list the basic commands for running the test cases listed above. For details on the respective implementation, please see the documentation of the implementation. Every implementation is responsible for its own documentation on how to build and run the interop test cases.
 
-Each combination is listed as `client` - `server`:
+Each combination is listed as `server` - `client` with the first command to run the server and the second command to run the client:
 
 ## mengelbart/roq - mengelbart/roq
 
