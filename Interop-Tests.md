@@ -36,61 +36,61 @@ Each combination is listed as `server` - `client` with the first command to run 
 ### 1. Client -> Server: Datagrams
 
 ```
-./interop -server -ffmpeg
+./interop -server
 ```
 
 ```
-./interop -send -ffmpeg -datagrams
+./interop -send -datagrams
 ```
 
 ### 2. Server -> Client: Datagrams
 
 ```
-./interop -server -ffmpeg -send -datagrams
+./interop -server -send -datagrams
 ```
 
 ```
-./interop -ffmpeg
+./interop
 ```
 
 ### 3. Client -> Server: 1 Packet per Stream
 
 ```
-./interop -server -ffmpeg
+./interop -server
 ```
 
 ```
-./interop -ffmpeg -send
+./interop -send -mode 1
 ```
 
 ### 4. Server -> Client: 1 Packet per Stream
 
 ```
-./interop -server -ffmpeg -send 
+./interop -server -send -mode 1
 ```
 
 ```
-./interop -ffmpeg
+./interop
 ```
 
 ### 5. Client -> Server: Multiple Packets per Stream
 
 ```
-./interop -server -ffmpeg
+./interop -server
 ```
 
 ```
-TODO
+./interop -send -mode 2
 ```
 
 ### 6. Server -> Client: Multiple Packets per Stream
 
 ```
-TODO
+./interop -server -send -mode 2
 ```
 
 ```
-./interop -ffmpeg
+./interop
 ```
 
 ### 7. Multiple flows
