@@ -220,34 +220,70 @@ TODO
 ### 1. Client -> Server: Datagrams
 
 ```
-
+./bbc-gst-roq-interop.sh --server --receive --datagram
 ```
 
 ```
-
+./bbc-gst-roq-interop.sh --client --send --datagram
 ```
 
 ### 2. Server -> Client: Datagrams
 
 ```
-
+./bbc-gst-roq-interop.sh --server --send --datagram
 ```
 
 ```
-
+./bbc-gst-roq-interop.sh --client --receive --datagram
 ```
 
 ### 3. Client -> Server: 1 Packet per Stream
 
+```
+./bbc-gst-roq-interop.sh --server --receive
+```
+
+```
+./bbc-gst-roq-interop.sh --client --send --stream-per-frame
+```
+
 ### 4. Server -> Client: 1 Packet per Stream
+
+```
+./bbc-gst-roq-interop.sh --server --send --stream-per-frame
+```
+
+```
+./bbc-gst-roq-interop.sh --client --receive
+```
 
 ### 5. Client -> Server: Multiple Packets per Stream
 
+```
+./bbc-gst-roq-interop.sh --server --receive
+```
+
+```
+./bbc-gst-roq-interop.sh --client --send --stream
+```
+
 ### 6. Server -> Client: Multiple Packets per Stream
+
+```
+./bbc-gst-roq-interop.sh --server --send --stream
+```
+
+```
+./bbc-gst-roq-interop.sh --client --receive
+```
 
 ### 7. Multiple flows
 
+TODO
+
 ### 8. Multiplexed RTP/RTCP using different flow IDs
+
+TODO
 
 ## bbc/gst-roq - Meetecho
 
