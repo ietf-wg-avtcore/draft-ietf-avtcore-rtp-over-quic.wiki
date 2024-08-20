@@ -73,21 +73,21 @@ Each combination is listed as `server` - `client` with the first command to run 
 ### 1. Client -> Server: Datagrams
 
 ```
-
+./interop -server -ffmpeg
 ```
 
 ```
-./interop -send -ffmpeg -datagrams
+
 ```
 
 ### 2. Server -> Client: Datagrams
 
 ```
-
+./interop -server -ffmpeg -send -datagrams
 ```
 
 ```
-./interop -ffmpeg -datagrams
+
 ```
 
 ### 3. Client -> Server: 1 Packet per Stream
@@ -104,16 +104,88 @@ Each combination is listed as `server` - `client` with the first command to run 
 
 ## mengelbart/roq - Meetecho
 
+TODO
+
 ## bbc/gst-roq - mengelbart/roq
+
+### 1. Client -> Server: Datagrams
+
+```
+
+```
+
+```
+
+```
+
+### 2. Server -> Client: Datagrams
+
+```
+
+```
+
+```
+
+```
+
+### 3. Client -> Server: 1 Packet per Stream
+
+### 4. Server -> Client: 1 Packet per Stream
+
+### 5. Client -> Server: Multiple Packets per Stream
+
+### 6. Server -> Client: Multiple Packets per Stream
+
+### 7. Multiple flows
+
+### 8. Multiplexed RTP/RTCP using different flow IDs
 
 ## bbc/gst-roq - bbc/gst-roq
 
+### 1. Client -> Server: Datagrams
+
+```
+
+```
+
+```
+
+```
+
+### 2. Server -> Client: Datagrams
+
+```
+
+```
+
+```
+
+```
+
+### 3. Client -> Server: 1 Packet per Stream
+
+### 4. Server -> Client: 1 Packet per Stream
+
+### 5. Client -> Server: Multiple Packets per Stream
+
+### 6. Server -> Client: Multiple Packets per Stream
+
+### 7. Multiple flows
+
+### 8. Multiplexed RTP/RTCP using different flow IDs
+
 ## bbc/gst-roq - Meetecho
+
+TODO
 
 ## Meetecho - mengelbart/roq
 
+TODO
+
 ## Meetecho - bbc/gst-roq
+
+TODO
 
 ## Meetecho - Meetecho
 
-
+TODO
