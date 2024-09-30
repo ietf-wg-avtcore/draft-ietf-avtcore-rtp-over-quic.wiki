@@ -20,7 +20,7 @@
 | Server\Client  | mengelbart/roq    | bbc/gst-roq  | Meetecho    |
 | -------------- | ----------------- | ------------ | ----------- |
 | mengelbart/roq | 1,2,3,4,5,6       | 1,2,3*,4,5,6 | 1,3         |
-| bbc/gst-roq    | 1,2*,4*,6         | 1,2,3,4,5,6  |             |
+| bbc/gst-roq    | 1,2,3,4*,6        | 1,2,3,4,5,6  |             |
 | Meetecho       | 2,4,              |              | 1,2,3,4,5,6 |
 
 *: Works but has issues, see TODOs in the list below.
@@ -129,7 +129,7 @@ TODO
 ./interop -server
 ```
 
-TODO: Fix errors logged from mengelbart/roq
+TODO: mengelbart/roq cannot always read packets on streams which receive RESET_STREAM
 
 ```
 ./bbc-gst-roq-interop.sh --client --send --stream-per-frame
@@ -195,8 +195,6 @@ TODO
 ./bbc-gst-roq-interop.sh --server --send --datagram
 ```
 
-TODO: Gstreamer crash at the end of the stream?
-
 ```
 ./interop
 ```
@@ -206,8 +204,6 @@ TODO: Gstreamer crash at the end of the stream?
 ```
 ./bbc-gst-roq-interop.sh --server --receive
 ```
-
-TODO: Fix crash
 
 ```
 ./interop -send -mode 1
@@ -219,11 +215,11 @@ TODO: Fix crash
 ./bbc-gst-roq-interop.sh --server --send --stream-per-frame
 ```
 
-TODO: Gstreamer crash after a couple of seconds into the stream?
-
 ```
 ./interop
 ```
+
+TODO: mengelbart/roq cannot always read packets on streams which receive RESET_STREAM
 
 ### 5. Client -> Server: Multiple Packets per Stream
 
