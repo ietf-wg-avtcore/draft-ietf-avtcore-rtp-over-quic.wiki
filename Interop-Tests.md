@@ -19,7 +19,7 @@
 
 | Server\Client  | mengelbart/roq    | bbc/gst-roq  | Meetecho    |
 | -------------- | ----------------- | ------------ | ----------- |
-| mengelbart/roq | 1,2,3,4,5,6       | 1,2,3*,4,5   | 1,3         |
+| mengelbart/roq | 1,2,3,4,5,6       | 1,2,3*,4,5,6 | 1,3         |
 | bbc/gst-roq    | 1,2*,4*,6         | 1,2,3,4,5,6  |             |
 | Meetecho       | 2,4,              |              | 1,2,3,4,5,6 |
 
@@ -164,9 +164,6 @@ TODO: Fix errors logged from mengelbart/roq
 ```
 ./bbc-gst-roq-interop.sh --client --receive
 ```
-
-TODO: Fix crash
-
 
 ### 7. Multiple flows
 
