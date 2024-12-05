@@ -19,11 +19,9 @@
 
 | Server\Client  | mengelbart/roq    | bbc/gst-roq  | Meetecho    |
 | -------------- | ----------------- | ------------ | ----------- |
-| mengelbart/roq | 1,2,3,4,5,6       | 1,2,3*,4,5,6 | 1,3         |
-| bbc/gst-roq    | 1,2,3,4*,6        | 1,2,3,4,5,6  |             |
+| mengelbart/roq | 1,2,3,4,5,6       | 1,2,3,4,5,6  | 1,3         |
+| bbc/gst-roq    | 1,2,3,4,5,6       | 1,2,3,4,5,6  |             |
 | Meetecho       | 2,4,              |              | 1,2,3,4,5,6 |
-
-*: Works but has issues, see TODOs in the list below.
 
 # How to run each Combination
 
