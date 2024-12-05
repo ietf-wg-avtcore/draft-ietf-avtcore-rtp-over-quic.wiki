@@ -129,8 +129,6 @@ TODO
 ./interop -server
 ```
 
-TODO: mengelbart/roq cannot always read packets on streams which receive RESET_STREAM
-
 ```
 ./bbc-gst-roq-interop.sh --client --send --stream-per-frame
 ```
@@ -219,8 +217,6 @@ TODO
 ./interop
 ```
 
-TODO: mengelbart/roq cannot always read packets on streams which receive RESET_STREAM
-
 ### 5. Client -> Server: Multiple Packets per Stream
 
 ```
@@ -230,8 +226,6 @@ TODO: mengelbart/roq cannot always read packets on streams which receive RESET_S
 ```
 ./interop -send -mode 2
 ```
-
-TODO: Fix crash
 
 ### 6. Server -> Client: Multiple Packets per Stream
 
